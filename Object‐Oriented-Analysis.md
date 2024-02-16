@@ -18,10 +18,10 @@
 | Ask EventControlActivity to save changes to the database. | EventControlActivity |
 
 ### EventQRCodeActivity
-| Responsibilities                              | Collaborators |
-| --------------------------------------------- | ------------- |
-| Generate and display the unique QR Code.              | Event |
-|                                        | EventControlActivity |
+| Responsibilities                                                        | Collaborators |
+| ----------------------------------------------------------------------- | ------------- |
+| Generate and display the unique QR Code.                                        | Event |
+| Ask EventControlActivity to bind the QR code with the activity.  | EventControlActivity |
 
 ### EventControlActivity
 | Responsibilities                                                       | Collaborators |

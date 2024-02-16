@@ -1,4 +1,4 @@
-[Home](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki) / [Object‐Oriented Analysis](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Object%E2%80%90Oriented-Analysis)
+[Home](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki) / [Object‐Oriented Analysis](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Object%E2%80%90Oriented-Analysis) /
 
 # CRC Cards
 

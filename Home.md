@@ -1,4 +1,7 @@
+[Home](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki) /
+
 # Welcome to the AndroidGPT-Pro wiki!
+
 ## Team Members
 * Yizhi Wang
 * Paul Li

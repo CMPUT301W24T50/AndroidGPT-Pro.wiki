@@ -57,11 +57,11 @@
 ## Profile
 
 ### ProfileActivity
-| Responsibilities            | Collaborators |
-| --------------------------- | ------------- |
-| Display user profile information. | CheckIn |
-|                                   | Profile |
-|                                  | Database |
+| Responsibilities              | Collaborators |
+| ----------------------------- | ------------- |
+| Display user's profile information. | CheckIn |
+|                                     | Profile |
+|                                    | Database |
 
 ### ProfileEditActivity
 | Responsibilities                                      | Collaborators |
@@ -73,6 +73,7 @@
 | Responsibilities                                  | Collaborators |
 | ------------------------------------------------- | ------------- |
 | Sync the profile details with the database.               | Event |
+|                                          | CheckInControlActivity |
 |                                             | ProfileEditActivity |
 |                                         | DatabaseControlActivity |
 

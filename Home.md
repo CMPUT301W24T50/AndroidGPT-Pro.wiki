@@ -2,6 +2,9 @@
 
 # Welcome to the AndroidGPT-Pro wiki!
 
+## Description
+This is an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.
+
 ## Team Members
 * Yizhi Wang
 * Paul Li

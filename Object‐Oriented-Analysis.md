@@ -22,6 +22,7 @@
 | ----------------------------------------------------------------------- | ------------- |
 | Generate and display the unique QR Code.                                        | Event |
 | Ask EventControlActivity to bind the QR code with the activity.  | EventControlActivity |
+|                                                                       | QRCheckActivity |
 
 ### EventControlActivity
 | Responsibilities                                                        | Collaborators |

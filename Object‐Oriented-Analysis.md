@@ -90,5 +90,6 @@
 | Interact with the database according to the call requirements. | EventControlActivity |
 |                                                              | CheckInControlActivity |
 |                                                              | ProfileControlActivity |
+|                                                            | DatabaseSecurityActivity |
 
 Notes: "Sync" includes uploading and downloading.

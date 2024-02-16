@@ -7,7 +7,7 @@
 * https://www.figma.com/file/bqV1Rmnuc8kiCBjfkP3bOq/AndroidGPT?type=design&node-id=0%3A1&mode=design&t=0V5uOWNfOVwSk77x-1
 
 
-## Key Components:
+## Key Components
 
 * Login/Registration Screens: Designed to facilitate easy entry and secure access for users.
 * Dashboard: Provides a central hub for user activity and navigation within the app.

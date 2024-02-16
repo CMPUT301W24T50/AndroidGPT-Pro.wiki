@@ -72,13 +72,13 @@
 ## Database
 
 ### DatabaseSecurityActivity
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-|                  |               |
+| Responsibilities                                              | Collaborators |
+| ------------------------------------------------------------- | ------------- |
+| Encrypt user data using algorithms such as hashing. | DatabaseControlActivity |
 
 ### DatabaseControlActivity
-| Responsibilities                            | Collaborators |
-| ------------------------------------------- | ------------- |
-| Fetch profile from the database.                    | Event |
-| Store profile info into the database.             | CheckIn |
-| Store the image id of the QR code. | ProfileControlActivity |
+| Responsibilities                                                      | Collaborators |
+| --------------------------------------------------------------------- | ------------- |
+| Interact with the database according to the call requirements. | EventControlActivity |
+|                                                              | CheckInControlActivity |
+|                                                              | ProfileControlActivity |

@@ -1,5 +1,5 @@
 # Welcome to the AndroidGPT-Pro wiki!
-## Team Members:
+## Team Members
 * Yizhi Wang
 * Paul Li
 * Kells Zhang

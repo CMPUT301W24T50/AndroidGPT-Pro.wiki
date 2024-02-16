@@ -39,13 +39,13 @@
 |                                                          | DatabaseInteractActivity |
 
 ### LocationGetActivity
-| Responsibilities                | Collaborators |
-| ------------------------------- | ------------- |
-| Display the map in the fragment. |              |
-| Show users’ location on the map. |              |
-| Initial maps.                   |               |
-| Allow Player to zoom in or zoom out the map. |  |
-| Return a map location when call. |              |
+| Responsibilities                   | Collaborators |
+| ---------------------------------- | ------------- |
+| Display the map in the fragment. | QRCheckActivity |
+| Show users’ location on the map.    |              |
+| Initial maps.                      |               |
+| Allow Player to zoom in or zoom out the map. |     |
+| Return a map location when call.    |              |
 
 ### CheckInControlActivity
 | Responsibilities | Collaborators |

@@ -8,27 +8,27 @@
 | Responsibilities                         | Collaborators |
 | ---------------------------------------- | ------------- |
 | Display details and information about the event. | Event |
-|                                               | Database |
 |                                                | CheckIn |
+|                                               | Database |
 
 ### EventEditActivity
 | Responsibilities                                                 | Collaborators |
 | ---------------------------------------------------------------- | ------------- |
-| Allow organizers to add/edit/delete events.                              | Event |
-| Ask EventControlActivity to save changes to the database. | EventControlActivity |
+| Allow organizers to add/edit/delete events.               | EventControlActivity |
+| Ask EventControlActivity to save changes to the database.                | Event |
 
 ### EventQRCodeActivity
 | Responsibilities                                                        | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
-| Generate and display the unique QR Code.                                        | Event |
-| Ask EventControlActivity to bind the QR code with the activity.  | EventControlActivity |
+| Generate and display the unique QR Code.                         | EventControlActivity |
+| Ask EventControlActivity to bind the QR code with the activity.                 | Event |
 
 ### EventControlActivity
-| Responsibilities                                                       | Collaborators |
-| ---------------------------------------------------------------------- | ------------- |
-| Sync the event details with the database.                          | EventEditActivity |
-| Collect the profile that relates to the event.               | DatabaseControlActivity |
-| Send some notifications to attendees if the organizer setted.                | Profile |
+| Responsibilities                                                        | Collaborators |
+| ----------------------------------------------------------------------- | ------------- |
+| Sync the event details with the database.                                     | Profile |
+| Collect the profile that relates to the event.                      | EventEditActivity |
+| Send some notifications to attendees if the organizer setted. | DatabaseControlActivity |
 
 ## CheckIn
 
@@ -57,9 +57,9 @@
 ### ProfileActivity
 | Responsibilities            | Collaborators |
 | --------------------------- | ------------- |
-| Display user profile information. | Profile |
+| Display user profile information. | CheckIn |
+|                                   | Profile |
 |                                  | Database |
-|                                   | CheckIn |
 
 ### ProfileEditActivity
 | Responsibilities                                      | Collaborators |
@@ -70,9 +70,9 @@
 ### ProfileControlActivity
 | Responsibilities                                  | Collaborators |
 | ------------------------------------------------- | ------------- |
-| Sync the profile details with the database. | ProfileEditActivity |
+| Sync the profile details with the database.               | Event |
+|                                             | ProfileEditActivity |
 |                                         | DatabaseControlActivity |
-|                                                           | Event |
 
 ## Database
 

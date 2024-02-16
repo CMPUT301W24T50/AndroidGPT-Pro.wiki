@@ -1,1 +1,1 @@
-TODO
+https://www.figma.com/file/bqV1Rmnuc8kiCBjfkP3bOq/AndroidGPT?type=design&node-id=0%3A1&mode=design&t=0V5uOWNfOVwSk77x-1

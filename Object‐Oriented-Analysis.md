@@ -36,23 +36,21 @@
 | Responsibilities                                                    | Collaborators |
 | ------------------------------------------------------------------- | ------------- |
 | Scan the Event-Specific QR Code.                              | EventQRCodeActivity |
-| Use the location and the user’s profile to commit a check in. | LocationGetActivity |
-|                                                            | ProfileControlActivity |
-|                                                           | DatabaseControlActivity |
+| Push the check in request to CheckInControlActivity.       | CheckInControlActivity |
 
 ### LocationGetActivity
-| Responsibilities                   | Collaborators |
-| ---------------------------------- | ------------- |
-| Display the map in the fragment. | QRCheckActivity |
-| Show users’ location on the map.    |              |
-| Initial maps.                      |               |
-| Allow Player to zoom in or zoom out the map. |     |
-| Return a map location when call.    |              |
+| Responsibilities                       | Collaborators |
+| -------------------------------------- | ------------- |
+| Get the location of the user. | CheckInControlActivity |
+| Return the location of the user in a map. |            |
 
 ### CheckInControlActivity
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-|                  |               |
+| Responsibilities                                             | Collaborators |
+| ------------------------------------------------------------ | ------------- |
+| Commit check in using the location and the users’ profile. | QRCheckActivity |
+| Sync the check in details with the database.           | LocationGetActivity |
+|                                                     | ProfileControlActivity |
+|                                                    | DatabaseControlActivity |
 
 ## Profile
 

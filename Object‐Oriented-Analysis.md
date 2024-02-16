@@ -55,8 +55,8 @@
 ## Profile
 
 ### ProfileActivity
-| Responsibilities     | Collaborators |
-| -------------------- | ------------- |
+| Responsibilities            | Collaborators |
+| --------------------------- | ------------- |
 | Display user profile information. | Profile |
 |                                  | Database |
 |                                   | CheckIn |

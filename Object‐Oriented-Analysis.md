@@ -24,11 +24,11 @@
 |                                        | EventControlActivity |
 
 ### EventControlActivity
-| Responsibilities                                        | Collaborators |
-| ------------------------------------------------------- | ------------- |
-| Sync the event details with the database.    | DatabaseInteractActivity |
-| Collect the profile that relates to the event. | ProfileControlActivity |
-| Send some notifications to attendees if the organizer setted.        |  |
+| Responsibilities                                                       | Collaborators |
+| ---------------------------------------------------------------------- | ------------- |
+| Sync the event details with the database.                          | EventEditActivity |
+| Collect the profile that relates to the event.               | DatabaseControlActivity |
+| Send some notifications to attendees if the organizer setted. | ProfileControlActivity |
 
 ## CheckIn
 

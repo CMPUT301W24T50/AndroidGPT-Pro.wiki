@@ -1,6 +1,6 @@
 [Home](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki) / [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/User-Interface-Mockups-and-Storyboard-Sequences) /
 
-## User Interface Design
+# User Interface Design
 
 * The user interface (UI) has been designed to provide an intuitive and efficient user experience. Below you will find the link to the Figma file containing the finalized wireframes and mockups for our application:
 

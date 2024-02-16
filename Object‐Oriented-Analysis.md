@@ -14,14 +14,14 @@
 ### EventEditActivity
 | Responsibilities                                                 | Collaborators |
 | ---------------------------------------------------------------- | ------------- |
-| Allow organizers to add/edit/delete events.               | EventControlActivity |
-| Ask EventControlActivity to save changes to the database.                | Event |
+| Allow organizers to add/edit/delete events.                              | Event |
+| Ask EventControlActivity to save changes to the database. | EventControlActivity |
 
 ### EventQRCodeActivity
 | Responsibilities                                                        | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
-| Generate and display the unique QR Code.                         | EventControlActivity |
-| Ask EventControlActivity to bind the QR code with the activity.                 | Event |
+| Generate and display the unique QR Code.                                        | Event |
+| Ask EventControlActivity to bind the QR code with the activity.  | EventControlActivity |
 
 ### EventControlActivity
 | Responsibilities                                                        | Collaborators |

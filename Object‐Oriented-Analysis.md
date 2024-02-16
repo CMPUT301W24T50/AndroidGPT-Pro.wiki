@@ -28,7 +28,7 @@
 | ---------------------------------------------------------------------- | ------------- |
 | Sync the event details with the database.                          | EventEditActivity |
 | Collect the profile that relates to the event.               | DatabaseControlActivity |
-| Send some notifications to attendees if the organizer setted. | ProfileControlActivity |
+| Send some notifications to attendees if the organizer setted.                | Profile |
 
 ## CheckIn
 
@@ -57,17 +57,22 @@
 ### ProfileActivity
 | Responsibilities     | Collaborators |
 | -------------------- | ------------- |
-| Display user profile information. |  |
+| Display user profile information. | Profile |
+|                                  | Database |
+|                                   | CheckIn |
 
 ### ProfileEditActivity
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-|                  |               |
+| Responsibilities                                      | Collaborators |
+| ----------------------------------------------------- | ------------- |
+| Allow users to add/edit/delete the profile (include image). | Profile |
+|                                              | ProfileControlActivity |
 
 ### ProfileControlActivity
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-|                  |               |
+| Responsibilities                                  | Collaborators |
+| ------------------------------------------------- | ------------- |
+| Sync the profile details with the database. | ProfileEditActivity |
+|                                         | DatabaseControlActivity |
+|                                                           | Event |
 
 ## Database
 
@@ -82,3 +87,5 @@
 | Interact with the database according to the call requirements. | EventControlActivity |
 |                                                              | CheckInControlActivity |
 |                                                              | ProfileControlActivity |
+
+Notes: "Sync" includes uploading and downloading.

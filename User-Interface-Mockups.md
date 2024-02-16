@@ -1,4 +1,4 @@
-[Home](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki) / [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/User-Interface-Mockups-and-Storyboard-Sequences) /
+[Home](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki) / [User Interface Mockups](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/User-Interface-Mockups) /
 
 ## User Interface Design
 

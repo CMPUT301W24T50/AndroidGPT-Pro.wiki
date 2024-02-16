@@ -28,7 +28,8 @@
 | ----------------------------------------------------------------------- | ------------- |
 | Sync the event details with the database.                                     | Profile |
 | Collect the profile that relates to the event.                      | EventEditActivity |
-| Send some notifications to attendees if the organizer setted. | DatabaseControlActivity |
+| Send some notifications to attendees if the organizer setted.     | EventQRCodeActivity |
+|                                                               | DatabaseControlActivity |
 
 ## CheckIn
 

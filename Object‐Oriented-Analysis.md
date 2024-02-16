@@ -9,24 +9,26 @@
 | ---------------------------------------- | ------------- |
 | Display details and information about the event. | Event |
 |                                               | Database |
+|                                                | CheckIn |
 
 ### EventEditActivity
-| Responsibilities                 | Collaborators |
-| -------------------------------- | ------------- |
-| Allow organizer to add or delete events. | Event |
-|                           | EventControlActivity |
+| Responsibilities                                                 | Collaborators |
+| ---------------------------------------------------------------- | ------------- |
+| Allow organizers to add/edit/delete events.                              | Event |
+| Ask EventControlActivity to save changes to the database. | EventControlActivity |
 
 ### EventQRCodeActivity
 | Responsibilities                              | Collaborators |
 | --------------------------------------------- | ------------- |
-| Display the unique QRcode generated for the event. | Database |
+| Generate and display the unique QR Code.           | Database |
+|                                        | EventControlActivity |
 
 ### EventControlActivity
-| Responsibilities                                                         | Collaborators |
-| ------------------------------------------------------------------------ | ------------- |
-| Send some notifications to attendees if the organizer setted. | DatabaseInteractActivity |
-|                                                                 | ProfileControlActivity |
-|                                                                        | QRCheckActivity |
+| Responsibilities                                        | Collaborators |
+| ------------------------------------------------------- | ------------- |
+| Sync the event details with the database.    | DatabaseInteractActivity |
+| Collect the profile that relates to the event. | ProfileControlActivity |
+| Send some notifications to attendees if the organizer setted.        |  |
 
 ## CheckIn
 
@@ -36,7 +38,7 @@
 | Scan the Event-Specific QR Code.                              | EventQRCodeActivity |
 | Use the location and the user’s profile to commit a check in. | LocationGetActivity |
 |                                                            | ProfileControlActivity |
-|                                                          | DatabaseInteractActivity |
+|                                                           | DatabaseControlActivity |
 
 ### LocationGetActivity
 | Responsibilities                   | Collaborators |
@@ -76,7 +78,7 @@
 | ---------------- | ------------- |
 |                  |               |
 
-### DatabaseInteractActivity
+### DatabaseControlActivity
 | Responsibilities                            | Collaborators |
 | ------------------------------------------- | ------------- |
 | Fetch profile from the database.                    | Event |

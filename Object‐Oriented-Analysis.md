@@ -20,7 +20,7 @@
 ### EventQRCodeActivity
 | Responsibilities                              | Collaborators |
 | --------------------------------------------- | ------------- |
-| Generate and display the unique QR Code.           | Database |
+| Generate and display the unique QR Code.              | Event |
 |                                        | EventControlActivity |
 
 ### EventControlActivity

@@ -2,6 +2,8 @@
 
 # CRC Cards
 
+Notes: "Sync" includes uploading and downloading.
+
 ## Event
 
 ### EventActivity
@@ -91,5 +93,3 @@
 |                                                              | CheckInControlActivity |
 |                                                              | ProfileControlActivity |
 |                                                            | DatabaseSecurityActivity |
-
-Notes: "Sync" includes uploading and downloading.

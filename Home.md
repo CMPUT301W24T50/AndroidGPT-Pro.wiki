@@ -21,3 +21,4 @@ This is an event management system where attendees check in using QR codes on th
 
 ## Project Part 3 Deliverables
 * [Code Base of Prototype](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Code-Base-of-Prototype)
+* [Object-Oriented Design](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Object%E2%80%90Oriented-Design)

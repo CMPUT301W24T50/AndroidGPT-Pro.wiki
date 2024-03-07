@@ -17,8 +17,17 @@ This is an event management system where attendees check in using QR codes on th
 * [Product Backlog](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Object%E2%80%90Oriented-Analysis)
-* Tool use: [AndroidStudio](https://developer.android.com/studio), [Github](https://github.com/), [Git](https://git-scm.com/), [Figma](https://www.figma.com/), [Drawio](https://www.drawio.com/).
+* See below for the tools used.
 
 ## Project Part 3 Deliverables
 * [Code Base of Prototype](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Code-Base-of-Prototype)
 * [Object-Oriented Design](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Object%E2%80%90Oriented-Design)
+* For the updated Product Backlog and User Interface Mockups and Storyboard Sequences, see Project Part 2 Deliverables.
+* See below for the tools used.
+
+## Tools Used
+* [Android Studio](https://developer.android.com/studio)
+* [Github](https://github.com/)
+* [Git](https://git-scm.com/)
+* [Figma](https://www.figma.com/)
+* [Drawio](https://www.drawio.com/)

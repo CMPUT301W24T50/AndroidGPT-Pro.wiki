@@ -27,7 +27,7 @@ This is an event management system where attendees check in using QR codes on th
 
 ## Tools Used
 * [Android Studio](https://developer.android.com/studio)
-* [Github](https://github.com/)
-* [Git](https://git-scm.com/)
-* [Figma](https://www.figma.com/)
 * [Drawio](https://www.drawio.com/)
+* [Figma](https://www.figma.com/)
+* [Git](https://git-scm.com/)
+* [Github](https://github.com/)

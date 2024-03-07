@@ -20,4 +20,4 @@ This is an event management system where attendees check in using QR codes on th
 * Tool use: [AndroidStudio](https://developer.android.com/studio), [Github](https://github.com/), [Git](https://git-scm.com/), [Figma](https://www.figma.com/), [Drawio](https://www.drawio.com/).
 
 ## Project Part 3 Deliverables
-* TODO
+* [Code Base of Prototype](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Code-Base-of-Prototype)

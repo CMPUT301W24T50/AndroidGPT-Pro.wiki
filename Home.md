@@ -20,6 +20,7 @@ This is an event management system where attendees check in using QR codes on th
 * See below for the tools used.
 
 ## Project Part 3 Deliverables
+* [**Release: Half-Way Checkpoint**](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/releases/tag/v1.0)
 * [Code Base of Prototype](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Code-Base-of-Prototype)
 * [Object-Oriented Design](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/wiki/Object%E2%80%90Oriented-Design)
 * For the updated Product Backlog and User Interface Mockups and Storyboard Sequences, see Project Part 2 Deliverables.

@@ -26,6 +26,12 @@ This is an event management system where attendees check in using QR codes on th
 * For the updated Product Backlog and User Interface Mockups and Storyboard Sequences, see Project Part 2 Deliverables.
 * See below for the tools used.
 
+## Project Part 4 Deliverables
+* **Release: Final Checkpoint**
+* For the updated Code Base of Prototype and Object-Oriented Design, see Project Part 3 Deliverables.
+* For the updated Product Backlog and User Interface Mockups and Storyboard Sequences, see Project Part 2 Deliverables.
+* See below for the tools used.
+
 ## Tools Used
 * [Android Studio](https://developer.android.com/studio)
 * [Drawio](https://www.drawio.com/)

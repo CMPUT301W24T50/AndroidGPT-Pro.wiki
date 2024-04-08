@@ -1,3 +1,3 @@
 
-![MockupsAndScreenDescriptions](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/assets/113307718/5c65b3ec-80c7-40ad-9cf8-3a7903ccc05f)
-![StoryBoard](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/assets/113307718/449c27b6-3811-44d2-840d-1d11a2402889)
+![StoryBoard (1)](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/assets/113307718/c01fb3ee-f907-4012-8426-8805ee54d27c)
+![Mockups (1)](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/assets/113307718/f19e0a58-10cb-426b-84b1-cdaaba4ed5f6)

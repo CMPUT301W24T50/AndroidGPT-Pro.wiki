@@ -27,7 +27,7 @@ This is an event management system where attendees check in using QR codes on th
 * See below for the tools used.
 
 ## Project Part 4 Deliverables
-* **Release: Final Checkpoint**
+* [**Release: Final Checkpoint**](https://github.com/CMPUT301W24T50/AndroidGPT-Pro/releases/tag/v2.0)
 * For the updated Code Base of Prototype and Object-Oriented Design, see Project Part 3 Deliverables.
 * For the updated Product Backlog and User Interface Mockups and Storyboard Sequences, see Project Part 2 Deliverables.
 * See below for the tools used.
